@@ -15,17 +15,19 @@ int main() {
 
     while (opcja != 0) {
         cout << "=== MENU GLOWNE ===" << endl;
+        cout << "2. Sprawdz czy liczba jest pierwsza" << endl;
         cout << "0. Wyjscie" << endl;
         cout << "Wybierz opcje: ";
         cin >> opcja;
 
-        if (opcja == 0) {
+        if (opcja == 2) {
+            int liczba;
+            cout << "Podaj liczbe: ";
+            cin >> liczba;
+            if (czyPierwsza(liczba)) cout << "Liczba jest pierwsza." << endl;
+            else cout << "Liczba NIE jest pierwsza." << endl;
+        } else if (opcja == 0) {
             cout << "Koniec programu." << endl;
-        } else {
-            cout << "Niepoprawna opcja!" << endl;
-        }
-        cout << endl;
-    }
 
     return 0;
 }
