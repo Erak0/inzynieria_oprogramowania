@@ -14,17 +14,18 @@ int main() {
 
     while (opcja != 0) {
         cout << "=== MENU GLOWNE ===" << endl;
+        cout << "1. Oblicz silnie" << endl;
         cout << "0. Wyjscie" << endl;
         cout << "Wybierz opcje: ";
         cin >> opcja;
 
-        if (opcja == 0) {
+        if (opcja == 1) {
+            int liczba;
+            cout << "Podaj liczbe: ";
+            cin >> liczba;
+            cout << "Silnia wynosi: " << obliczSilnie(liczba) << endl;
+        } else if (opcja == 0) {
             cout << "Koniec programu." << endl;
-        } else {
-            cout << "Niepoprawna opcja!" << endl;
-        }
-        cout << endl;
-    }
 
     return 0;
 }
